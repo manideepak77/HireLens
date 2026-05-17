@@ -1,0 +1,28 @@
+{
+  "verdict": "Accepted",
+  "confidence": 95,
+  "match_score": 92,
+  "strengths": [
+    "Expertise in distributed systems",
+    "Strong proficiency in Go and Kubernetes",
+    "Extensive experience with AWS cloud architecture"
+  ],
+  "weaknesses": [
+    "Could benefit from more leadership data",
+    "Minor missing niche security certifications",
+    "Brief tenure at most recent startup"
+  ],
+  "factors": [
+    { "name": "Technical Skills", "score": 95, "max": 100 },
+    { "name": "Experience", "score": 90, "max": 100 },
+    { "name": "Education", "score": 85, "max": 100 },
+    { "name": "Domain Match", "score": 98, "max": 100 }
+  ],
+  "simulator_options": [
+    { "skill": "Team Lead Exp", "boost": 5 },
+    { "skill": "Security Cert", "boost": 4 },
+    { "skill": "Public Speaking", "boost": 2 },
+    { "skill": "Tech Blog", "boost": 2 }
+  ],
+  "bias_flag": false
+}

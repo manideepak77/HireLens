@@ -1,0 +1,28 @@
+{
+  "verdict": "Borderline",
+  "confidence": 78,
+  "match_score": 65,
+  "strengths": [
+    "Strong Python and SQL alignment",
+    "Solid academic background in Computer Science",
+    "Experience with backend API development"
+  ],
+  "weaknesses": [
+    "Missing cloud deployment experience (AWS/GCP)",
+    "No Docker or Kubernetes exposure",
+    "Limited experience with CI/CD pipelines"
+  ],
+  "factors": [
+    { "name": "Technical Skills", "score": 70, "max": 100 },
+    { "name": "Experience", "score": 65, "max": 100 },
+    { "name": "Education", "score": 90, "max": 100 },
+    { "name": "Domain Match", "score": 60, "max": 100 }
+  ],
+  "simulator_options": [
+    { "skill": "AWS Certified", "boost": 12 },
+    { "skill": "Docker/K8s Basics", "boost": 10 },
+    { "skill": "CI/CD Implementation", "boost": 8 },
+    { "skill": "Terraform Knowledge", "boost": 7 }
+  ],
+  "bias_flag": false
+}

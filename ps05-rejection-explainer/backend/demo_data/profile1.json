@@ -1,0 +1,28 @@
+{
+  "verdict": "Rejected",
+  "confidence": 92,
+  "match_score": 35,
+  "strengths": [
+    "Experience in customer-facing roles",
+    "Basic knowledge of web development",
+    "Clear formatting and presentation"
+  ],
+  "weaknesses": [
+    "Missing 3+ years of React experience",
+    "No demonstrated proficiency with Node.js",
+    "Lack of professional software engineering background"
+  ],
+  "factors": [
+    { "name": "Technical Skills", "score": 20, "max": 100 },
+    { "name": "Experience", "score": 40, "max": 100 },
+    { "name": "Education", "score": 60, "max": 100 },
+    { "name": "Domain Match", "score": 30, "max": 100 }
+  ],
+  "simulator_options": [
+    { "skill": "React Mastery", "boost": 15 },
+    { "skill": "Node.js Projects", "boost": 12 },
+    { "skill": "Fullstack Bootcamp", "boost": 10 },
+    { "skill": "Open Source Contributions", "boost": 8 }
+  ],
+  "bias_flag": false
+}
